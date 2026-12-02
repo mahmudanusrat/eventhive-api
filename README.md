@@ -155,3 +155,9 @@ Error:
   "message": "Error message"
 }
 ```
+
+## Project Links
+
+- GitHub Repository: (https://github.com/mahmudanusrat/eventhive-api)
+- Live API: (https://my-eventhive-api.vercel.app)
+- Interview Video: (https://drive.google.com/file/d/1BPFv4d4VKmA1Ze3tCNzYppn-HeeXOGRT/view)
